@@ -1,0 +1,24 @@
+{
+  "name": "Pink Dream #00001",
+  "symbol": "MKTNFT",
+  "description": "MKT WORLD Devnet Test Sneaker",
+  "image": "https://raw.githubusercontent.com/fukushin0609/mkt-world-nft-assets/main/00001.png",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Level",
+      "value": 1
+    },
+    {
+      "trait_type": "Color",
+      "value": "Pink White"
+    },
+    {
+      "trait_type": "Serial",
+      "value": "00001"
+    }
+  ]
+}
